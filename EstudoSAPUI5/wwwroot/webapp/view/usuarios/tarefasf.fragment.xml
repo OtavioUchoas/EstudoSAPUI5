@@ -1,0 +1,16 @@
+<c:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:c="sap.ui.core"
+>
+<Dialog xmlns="sap.m" title="Cadastre sua tarefa:">
+    <VBox class="sapUiSmallMargin">
+         <Label text="Tarefa" labelFor="inputTarefa" required="true" showColon="true" />
+         <Input id="inputTarefa" placeholder="Digite sua tarefa"/>
+    </VBox>
+
+    <buttons>
+        <Button text="Fechar" press=".onFecharDialog"/>
+        <Button text="Salvar" press=".onSalvarTarefa"/>
+    </buttons>
+</Dialog>
+</c:FragmentDefinition>

@@ -1,0 +1,65 @@
+<mvc:View
+   controllerName="root.controller.usuarios.Tarefas"
+   xmlns="sap.m"
+   xmlns:mvc="sap.ui.core.mvc"
+   displayBlock="true">
+   <Page
+    titleAlignment="Start"
+    title="{i18n>tarefasListTitle}"
+   >
+       <content>
+           <Table
+      id="tarefas"
+      alternateRowColors="true"
+      backgroundDesign="Solid"
+      width="auto"
+      sticky="HeaderToolbar,ColumnHeaders"
+      items="{
+				path : 'tarefas>/'
+			}">
+         <headerToolbar>
+            <OverflowToolbar>
+              <ToolbarSpacer />
+                <Button
+                        text="{i18n>adicionarTarefas}"
+                        icon="sap-icon://add"
+                        type="Emphasized"
+                        width="150px"
+                        press=".onPressAdicionarTarefa"  
+                  />
+            </OverflowToolbar>
+        </headerToolbar>
+      <columns>
+          <Column
+              demandPopin="true"
+              hAlign="Initial"
+              minScreenWidth="Small"
+              width="200px">
+              <Text text="{i18n>usuariosdescricao}" />
+          </Column>
+           <Column
+                hAlign="End"
+                minScreenWidth="Small"
+                demandPopin="true">
+                <Text text="{i18n>usuariosRemoverTarefa}" />
+            </Column>
+      </columns>
+      <items>
+        <ColumnListItem>
+            <cells>
+                <ObjectNumber number="{tarefas>descriçãoTarefa}" />
+                    <Button
+                        icon="sap-icon://sys-cancel"
+                        type="Negative"
+                        width="50px"
+                        tooltip="{i18n>tarefas.tooltipDetails}"
+                        press=".onPressDeletarTarefa"
+                    />
+            </cells>
+        </ColumnListItem>
+      </items>
+  </Table> 
+       </content>
+   </Page>
+    
+</mvc:View>

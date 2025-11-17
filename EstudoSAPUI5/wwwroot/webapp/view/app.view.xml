@@ -1,0 +1,37 @@
+<mvc:View
+    controllerName="root.controller.App"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true" 
+    height="93vh"
+    
+    >
+    <Page
+        enableScrolling="false" 
+    >
+        <content>
+            <App
+            class="myAppDemoWT"
+            id="app"/>
+        </content>
+        <customHeader>
+        </customHeader>
+        <footer>
+        </footer>
+        <headerContent>
+            <OverflowToolbar
+        >
+            <content>
+                  <ToolbarSpacer />
+                  <Button
+                      icon="sap-icon://log"
+                      text="{i18n>deslogar}"
+                      type="Negative"
+                      width="100px"
+                      press=".onPressDeslogar">
+                  </Button>
+            </content>
+        </OverflowToolbar>
+        </headerContent>
+    </Page>
+</mvc:View>

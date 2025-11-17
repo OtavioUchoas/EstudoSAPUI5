@@ -1,0 +1,36 @@
+<mvc:View
+   controllerName="root.controller.usuarios.Login"
+   xmlns="sap.m"
+   xmlns:mvc="sap.ui.core.mvc"
+   displayBlock="true">
+
+    <Page title="{i18n>LoginUsuario}">
+        <content>
+            <VBox
+                width="100%"
+                justifyContent="Center"
+                alignItems="Center"
+                class="sapUiSmallMarginTop">
+
+                <Panel
+                    width="300px"
+                    headerText="Acesso"
+                    class="sapUiMediumMargin">
+
+                    <VBox>
+                        <Label text="Email" labelFor="inputEmail" required="true" showColon="true" />
+                        <Input id="inputEmail" placeholder="Digite seu email..." type="Email"/>
+
+                        <Label text="Senha" labelFor="inputSenha" class="sapUiSmallMarginTop" required="true" showColon="true"/>
+                        <Input id="inputSenha" placeholder="Digite sua senha..." type="Password"/>
+                        <HBox justifyContent="SpaceAround" class="sapUiSmallMarginTop">
+                            <Button text="Login" type="Emphasized" icon="sap-icon://visits" press="onLoginButtonPress"></Button>
+                            <Button text="Cadastrar" type="Emphasized" icon="sap-icon://add-employee" press="onCadastrarButtonPress"></Button>
+                        </HBox>
+                    </VBox>
+                </Panel>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

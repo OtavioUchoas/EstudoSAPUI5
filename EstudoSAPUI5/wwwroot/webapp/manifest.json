@@ -1,0 +1,103 @@
+{
+    "_version": "1.9.0",
+    "sap.app": {
+        "_version": "1.2.0",
+        "id": "root",
+        "type": "application",
+        "applicationVersion": {
+            "version": "1.0.0"
+        },
+        "title": "{{appTitle}}",
+        "description": "{{appDescription}}"
+    },
+    "sap.ui": {
+        "_version": "1.3.0",
+        "technology": "UI5",
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        },
+        "supportedThemes": []
+    },
+    "sap.ui5": {
+        "dependencies": {
+            "minUI5Version": "1.108.0",
+            "libs": {
+                "sap.ui.core": {},
+                "sap.m": {}
+            }
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "root.i18n.i18n",
+                    "supportedLocales": [
+                        "pt_BR"
+                    ],
+                    "fallbackLocale": "pt_BR"
+                }
+            }
+        },
+        "rootView": {
+            "viewName": "root.view.app",
+            "type": "XML",
+            "id": "app"
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        },
+        "resources": {
+            "css": [
+                {
+                    "uri": "css/style.css"
+                }
+            ]
+        },
+        "routing": {
+            "config": {
+                "routerClass": "sap.m.routing.Router",
+                "type": "View",
+                "viewType": "XML",
+                "path": "root.view",
+                "controlId": "app",
+                "controlAggregation": "pages"
+            },
+            "routes": [
+                {
+                    "pattern": "",
+                    "name": "login",
+                    "target": "login"
+                },
+                {
+                    "pattern": "cadastro",
+                    "name": "cadastro",
+                    "target": "cadastro"
+                },
+                {
+                    "pattern": "tarefas",
+                    "name": "tarefas",
+                    "target": "tarefas"
+                }
+            ],
+            "targets": {
+                "login": {
+                    "id": "login",
+                    "name": "usuarios/login"
+                },
+                "cadastro": {
+                    "id": "cadastro",
+                    "name": "usuarios/cadastro"
+                },
+                "tarefas": {
+                    "id": "tarefas",
+                    "name": "usuarios/tarefas"
+                    
+                }
+                
+                
+        }
+    }
+}}
